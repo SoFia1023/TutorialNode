@@ -1,0 +1,18 @@
+# dependencias
+node_modules/
+
+# logs y coberturas
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+coverage/
+
+# editor/OS
+.DS_Store
+.vscode/
+*.swp
+
+# env (si llegas a usarlo)
+.env
+.env.local
